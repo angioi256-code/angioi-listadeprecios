@@ -1,0 +1,5 @@
+[
+  { "nombre": "Cambio de módulo", "precio": 50000 },
+  { "nombre": "Cambio de batería", "precio": 30000 },
+  { "nombre": "Pin de carga", "precio": 25000 }
+]
